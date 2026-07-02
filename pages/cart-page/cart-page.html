@@ -13,119 +13,103 @@
     <div class='content h-screen flex p-4 items-center justify-center'>
         <div class="w-full h-full">
             <div class="h-[70%] p-4 w-full">
-                <h2 class="text-xl font-bold">Card</h2>
-                <table class="w-[80%] text-left">
-                    <tr class="">
-                        <th>Image</th>
-                        <th>Brand</th>
-                        <th>Model</th>
-                        <th>Price($)</th>
-                        <th>Count</th>
-                        <th>Actions</th>
-                    </tr>
-                    <tr class="bg-gray-200 rounded-lg">
-                        <td class="px-3 py-2"><img class="w-[70px] h-[70px] rounded-lg" src="../../public/images/image 80.png" alt=""></td>
-                        <td class="px-3 py-2">Dell</td>
-                        <td class="px-3 py-2">M4 22</td>
-                        <td class="px-3 py-2">999.99$</td>
-                        <td class="px-3 py-2">
-                            <select class="bg-white px-3 py-2 rounded-lg" name="" id="">
-                                <option value="">1</option>
-                            </select>
-                        </td>
-                        <td class="px-3 py-2">
-                            <button class="text-white bg-blue-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Edit
-                            </button>
-                            <button class="text-white bg-red-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Delete
-                            </button>
-                        </td>
-                    </tr>
 
-                    <tr class="bg-gray-200 rounded-lg">
-                        <td class="px-3 py-2"><img class="w-[70px] h-[70px] rounded-lg" src="../../public/images/image 80.png" alt=""></td>
-                        <td class="px-3 py-2">Dell</td>
-                        <td class="px-3 py-2">M4 22</td>
-                        <td class="px-3 py-2">999.99$</td>
-                        <td class="px-3 py-2">
-                            <select class="bg-white px-3 py-2 rounded-lg" name="" id="">
-                                <option value="">1</option>
-                            </select>
-                        </td>
-                        <td class="px-3 py-2">
-                            <button class="text-white bg-blue-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Edit
-                            </button>
-                            <button class="text-white bg-red-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Delete
-                            </button>
-                        </td>
-                    </tr>
+                <h2 class='text-4xl font-bold pb-4'>Card</h2>
 
-                    <tr class="bg-gray-200 rounded-lg">
-                        <td class="px-3 py-2"><img class="w-[70px] h-[70px] rounded-lg" src="../../public/images/image 80.png" alt=""></td>
-                        <td class="px-3 py-2">Dell</td>
-                        <td class="px-3 py-2">M4 22</td>
-                        <td class="px-3 py-2">999.99$</td>
-                        <td class="px-3 py-2">
-                            <select class="bg-white px-3 py-2 rounded-lg" name="" id="">
-                                <option value="">1</option>
-                            </select>
-                        </td>
-                        <td class="px-3 py-2">
-                            <button class="text-white bg-blue-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Edit
-                            </button>
-                            <button class="text-white bg-red-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Delete
-                            </button>
-                        </td>
-                    </tr>
-                    
-                    <tr class="bg-gray-200 rounded-lg">
-                        <td class="px-3 py-2"><img class="w-[70px] h-[70px] rounded-lg" src="../../public/images/image 80.png" alt=""></td>
-                        <td class="px-3 py-2">Dell</td>
-                        <td class="px-3 py-2">M4 22</td>
-                        <td class="px-3 py-2">999.99$</td>
-                        <td class="px-3 py-2">
-                            <select class="bg-white px-3 py-2 rounded-lg" name="" id="">
-                                <option value="">1</option>
-                            </select>
-                        </td>
-                        <td class="px-3 py-2">
-                            <button class="text-white bg-blue-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Edit
-                            </button>
-                            <button class="text-white bg-red-500 hover:bg-red-600 px-3 py-2 rounded-lg">
-                                Delete
-                            </button>
-                        </td>
-                    </tr>
+                    <div class="w-[100%] flex flex-col">
 
-                    <tr class="bg-gray-200 rounded-lg">
-                        <td class="px-3 py-2"><img class="w-[70px] h-[70px] rounded-lg" src="../../public/images/image 80.png" alt=""></td>
-                        <td class="px-3 py-2">Dell</td>
-                        <td class="px-3 py-2">M4 22</td>
-                        <td class="px-3 py-2">999.99$</td>
-                        <td class="px-3 py-2">
-                            <select class="bg-white px-3 py-2 rounded-lg" name="" id="">
-                                <option value="">1</option>
-                            </select>
-                        </td>
-                        <td class="px-3 py-2">
-                            <button class="text-white bg-blue-500 hover:bg-red-600 px-3 py-2 rounded-lg">
+                    <div class="flex text-left font-bold space-x-25 py-2">
+                      <div class="w-[15%]">Image</div>
+                      <div class="w-[15%]">Brand</div>
+                      <div class="w-[15%]">Model</div>
+                      <div class="w-[15%]">Price ($)</div>
+                      <div class="w-[15%]">Count</div>
+                      <div class="w-[15%]">Actions</div>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+      
+                      <div class="rounded-2xl items-center flex justify-between text-left font-bold text-black px-10 py-3 flex bg-gray-300">
+                        <div>
+                          <img class="w-[60px] h-[60px]" src="../../public/images/image 80.png" alt="PC">
+                        </div>
+                        <div class="font-bold text-black">Dell</div>
+                        <div class="font-bold text-black">M4 22</div>
+                        <div class="font-bold text-black">1199.99</div>
+                        <div class="font-bold text-black">2</div>
+                        <div class="flex gap-2.5">
+                            <button class="text-white bg-blue-500 hover:bg-blue-600 px-4 py-1 rounded-lg">
                                 Edit
                             </button>
-                            <button class="text-white bg-red-500 hover:bg-red-600 px-3 py-2 rounded-lg">
+
+                            <button class="text-white bg-red-500 hover:bg-red-600 px-4 py-1 rounded-lg">
                                 Delete
                             </button>
-                        </td>
-                    </tr>
+                        </div>
+                      </div>
 
-                </table>
+                      <div class="rounded-2xl items-center flex justify-between text-left font-bold text-black px-10 py-3 flex bg-gray-300">
+                        <div>
+                          <img class="w-[60px] h-[60px]" src="../../public/images/Apple.png" alt="PC">
+                        </div>
+                        <div class="font-bold text-black">Apple</div>
+                        <div class="font-bold text-black">Mc 11pro</div>
+                        <div class="font-bold text-black">1999.99</div>
+                        <div class="font-bold text-black">1</div>
+                        <div class="flex gap-2.5">
+                            <button class="text-white bg-blue-500 hover:bg-blue-600 px-4 py-1 rounded-lg">
+                                Edit
+                            </button>
+
+                            <button class="text-white bg-red-500 hover:bg-red-600 px-4 py-1 rounded-lg">
+                                Delete
+                            </button>
+                        </div>
+                      </div>
+
+                      <div class="rounded-2xl items-center flex justify-between text-left font-bold text-black px-10 py-3 flex bg-gray-300">
+                        <div>
+                          <img class="w-[60px] h-[60px]" src="../../public/images/Asus.png" alt="PC">
+                        </div>
+                        <div class="font-bold text-black">Asus</div>
+                        <div class="font-bold text-black">As a24</div>
+                        <div class="font-bold text-black">899.99</div>
+                        <div class="font-bold text-black">1</div>
+                        <div class="flex gap-2.5">
+                            <button class="text-white bg-blue-500 hover:bg-blue-600 px-4 py-1 rounded-lg">
+                                Edit
+                            </button>
+
+                            <button class="text-white bg-red-500 hover:bg-red-600 px-4 py-1 rounded-lg">
+                                Delete
+                            </button>
+                        </div>
+                      </div>
+
+                      <div class="rounded-2xl items-center flex justify-between text-left font-bold text-black px-10 py-3 flex bg-gray-300">
+                        <div>
+                          <img class="w-[60px] h-[60px]" src="../../public/images/Microsoft.png" alt="PC">
+                        </div>
+                        <div class="font-bold text-black">Microsoft</div>
+                        <div class="font-bold text-black">Mic11</div>
+                        <div class="font-bold text-black">2399.99</div>
+                        <div class="font-bold text-black">3</div>
+                        <div class="flex gap-2.5">
+                            <button class="text-white bg-blue-500 hover:bg-blue-600 px-4 py-1 rounded-lg">
+                                Edit
+                            </button>
+
+                            <button class="text-white bg-red-500 hover:bg-red-600 px-4 py-1 rounded-lg">
+                                Delete
+                            </button>
+                        </div>
+                      </div>
+                      
+                    </div>
+
+                    </div>
+                  </div>
             </div>
-
         </div>
     </div>
 

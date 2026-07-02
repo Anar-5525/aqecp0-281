@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+    <include id="header" src="../../components/header/header-components.html"></include>
+
+    <div class="flex items-center flex-col justify-center">
+        <form class='w-[600px] space-y-3 p-3'>
+            <h2 class='font-medium text-4xl text-center'>Create product</h2>
+            <p>Brand</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+            <p>Model</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+             <p>Category</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+            <p>Description</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-20'>
+            <p>Price</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+            <p>Rating</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+            <p>Image URL</p>
+            <input type="text" class='w-full bg-white border border-gray-400 rounded-md px-4 py-2'>
+            <p>Preview</p>
+
+        </form>
+
+        <div>
+            <button class="justify-start text-white bg-blue-500 hover:bg-blue-600 px-3 py-2 rounded-lg mb-2">
+                Save
+            </button>
+
+            <button class="justify-start text-white bg-yellow-500 hover:bg-yellow-600 px-3 py-2 rounded-lg mb-2">
+                Reset
+            </button>
+        </div>
+    </div>
+
+    <include id="footer" src="../../components/footer/footer-components.html"></include>
+
+    <script type="module" src="../../utils/include.js"></script>
+</body>
+</html>
